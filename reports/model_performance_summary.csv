@@ -1,0 +1,7 @@
+Disease,Model,Accuracy,Precision,Recall,F1 Score,ROC-AUC,Is Best Model
+Diabetes,logistic_regression,0.6948,0.5507,0.7037,0.6179,0.7924,No
+Diabetes,random_forest,0.7468,0.619,0.7222,0.6667,0.8254,Yes
+Diabetes,svm,0.7208,0.5965,0.6296,0.6126,0.8009,No
+Heart,logistic_regression,0.8852,0.8387,0.9286,0.8814,0.9621,Yes
+Heart,random_forest,0.8852,0.8387,0.9286,0.8814,0.9508,No
+Heart,svm,0.8852,0.8387,0.9286,0.8814,0.9524,No
